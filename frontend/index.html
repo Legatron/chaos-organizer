@@ -1,0 +1,42 @@
+<!-- Каркас интерфейса: шапка с поиском/действиями, лента и поле ввода. -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chaos Organizer</title>
+</head>
+<body>
+  <header>
+    <input id="search-input" type="text" placeholder="Поиск...">
+    <select id="search-type" title="Фильтр по типу">
+      <option value="">Все</option>
+      <option value="text">Текст</option>
+      <option value="file">Файлы</option>
+      <option value="geo">Геолокация</option>
+      <option value="crypto">Шифрованные</option>
+    </select>
+    <button id="geo-btn" title="Геолокация" aria-label="Геолокация">
+      <svg class="geo-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+        <circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"></circle>
+        <circle cx="12" cy="12" r="3.5" fill="currentColor"></circle>
+        <path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+      </svg>
+    </button>
+    <label for="file-input" id="upload-label" title="Загрузить файл">📎</label>
+    <input id="file-input" type="file" hidden>
+    <label for="encrypted-file-input" id="encrypted-upload-label" title="Загрузить зашифрованный файл (по паролю)">🔒</label>
+    <input id="encrypted-file-input" type="file" hidden>
+</header>
+
+  <main id="messages"></main>
+
+  <footer>
+    <input id="message-input" type="text" placeholder="Введите сообщение...">
+    <button id="emoji-btn" title="Emoji">😀</button>
+    <button id="send-btn">Отправить</button>
+  </footer>
+
+  <div id="emoji-panel" hidden></div>
+</body>
+</html>

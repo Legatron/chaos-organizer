@@ -1,0 +1,38 @@
+{
+  "name": "chaos-organizer",
+  "version": "1.0.0",
+  "description": "Chaos Organizer — бот-органайзер",
+  "main": "backend/app.js",
+  "scripts": {
+    "build": "webpack --mode production",
+    "dev": "webpack serve --mode development",
+    "backend": "node backend/app.js",
+    "start": "node backend/app.js",
+    "lint": "eslint backend frontend"
+  },
+  "dependencies": {
+    "@koa/cors": "^5.0.0",
+    "crypto-js": "^4.2.0",
+    "http-event-stream": "^0.2.0",
+    "koa": "^2.14.0",
+    "koa-bodyparser": "^4.4.0",
+    "koa-combine-routers": "^4.0.0",
+    "koa-router": "^12.0.0",
+    "ws": "^8.14.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.0",
+    "@babel/preset-env": "^7.23.0",
+    "@eslint/js": "^10.0.1",
+    "babel-loader": "^9.1.0",
+    "css-loader": "^6.8.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "html-webpack-plugin": "^5.5.0",
+    "mini-css-extract-plugin": "^2.10.2",
+    "style-loader": "^3.3.0",
+    "webpack": "^5.88.0",
+    "webpack-cli": "^5.1.0",
+    "webpack-dev-server": "^6.1.0"
+  }
+}
